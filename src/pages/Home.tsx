@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { 
-  ArrowLeft, Star, ShieldCheck, Clock, Wallet, 
-  Zap, Droplets, Wind, MonitorSmartphone, Hammer, PaintRoller, Home as HomeIcon, Sparkles, ChevronLeft
+  ArrowLeft, Star, ShieldCheck, Zap, Droplets, Wind,
+  MonitorSmartphone, Hammer, PaintRoller, Home as HomeIcon, Sparkles, ChevronLeft
 } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { mockTechnicians } from '../data/mockData';

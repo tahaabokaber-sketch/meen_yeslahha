@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Layers, Search, Plus, Edit2, Trash2, Wrench } from 'lucide-react';
+import { Search, Plus, Edit2, Trash2 } from 'lucide-react';
 import { mockCategories } from '../../data/mockData';
 import { motion } from 'framer-motion';
 
@@ -10,7 +10,7 @@ const ICON_MAP: Record<string, string> = {
 
 export default function AdminServices() {
   const [search, setSearch] = useState('');
-  const [categories, setCategories] = useState(mockCategories);
+  const [categories] = useState(mockCategories);
 
   const filtered = categories.filter(c => c.name.includes(search) || c.description.includes(search));
 

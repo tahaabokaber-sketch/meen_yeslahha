@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import { Star, ThumbsUp, MessageSquare, Filter } from 'lucide-react';
-import { mockReviews, mockTechnicians } from '../../data/mockData';
 import { motion } from 'framer-motion';
 
 function StarRating({ rating }: { rating: number }) {

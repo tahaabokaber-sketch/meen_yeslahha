@@ -1,6 +1,5 @@
 import { useState } from 'react';
-import { Star, Search, Eye, ThumbsUp, Flag } from 'lucide-react';
-import { mockTechnicians } from '../../data/mockData';
+import { Star, Search, ThumbsUp, Flag } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const ALL_REVIEWS = [
